@@ -6,7 +6,7 @@ package org.hayk.leetcode.hard
  * URL: https://leetcode.com/problems/text-justification
  */
 object Number68 {
-  def justify(words: Array[String], maxWidth: Int): List[String] = {
+  def fullJustify(words: Array[String], maxWidth: Int): List[String] = {
     var lines = List[String]()
     var curLine = Array[String]()
 
